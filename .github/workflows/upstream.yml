@@ -1,10 +1,6 @@
 name: Upstream self-hosted
 
-on:
-  push:
-    branches: [ master, ci ]
-    paths: [ '**.c', '**.h', '**.yml' ]
-
+on: workflow_dispatch
 jobs:
   selfhosted:
     if: github.repository == 'openssh/openssh-portable-selfhosted'
